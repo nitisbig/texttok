@@ -25,7 +25,6 @@ export default function UploadSourceWindow(){
         },
         onSuccess: ()=>{
             queryClient.invalidateQueries({queryKey: ['chapter']})
-            queryClient.invalidateQueries({queryKey: ['tweet']})
             router.push('/tweet')
         }
     })
